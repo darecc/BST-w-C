@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1765052411 source:d:\myprojects\c++\bst\bst.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	<locale.h>
+
