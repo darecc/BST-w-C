@@ -1,7 +1,8 @@
 # depslib dependency file v1.0
-1765052411 source:d:\myprojects\c++\bst\bst.c
+1765106145 source:d:\myprojects\c++\bst\bst.c
 	<stdio.h>
 	<stdlib.h>
-	<windows.h>
-	<locale.h>
+	"BST.h"
+
+1765106145 d:\myprojects\c++\bst\bst.h
 

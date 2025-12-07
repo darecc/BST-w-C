@@ -34,6 +34,10 @@
 		<Unit filename="BST.c">
 			<Option compilerVar="CC" />
 		</Unit>
+		<Unit filename="BST.h" />
+		<Unit filename="main.c">
+			<Option compilerVar="CC" />
+		</Unit>
 		<Extensions>
 			<lib_finder disable_auto="1" />
 		</Extensions>

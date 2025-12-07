@@ -1,15 +1,7 @@
 //Drzewo BST w wersji bez dublowania wartości. Nie dodaje elementu do drzewa, jeśli ta wartość już jest w drzewie
 #include <stdio.h>
 #include <stdlib.h>
-#include <windows.h>
-#include <locale.h>
-
-// Struktura węzła drzewa BST
-typedef struct TreeNode {
-    int data;
-    struct TreeNode* left;
-    struct TreeNode* right;
-} TreeNode;
+#include "BST.h"
 
 // Tworzenie nowego węzła
 TreeNode* create_node(int value) {
@@ -238,51 +230,3 @@ void show(TreeNode* root) {
     show_tree(root, 0);
 }
 
-int main() {
-    SetConsoleOutputCP(65001);
-    SetConsoleCP(65001); // Dla wejścia też
-    setlocale(LC_ALL, ".UTF-8");
-    TreeNode* root = NULL;
-    int opcja = -1;
-    int liczba = -1;
-    int index = -1;
-    while(opcja != 0)
-    {
-    system("cls");
-    printf("\nAktualny stan drzewa: ");
-    show(root);
-
-    printf("\n\nCo chcesz zrobić?\n");
-    printf("0. Zakończyć program.\n");
-    printf("1. Dodać element.\n");
-    printf("2. Usunąć element.\n");
-    printf("3. Wyświetlić drzewo.\n");
-    scanf("%i", &opcja);
-    switch (opcja)
-    {
-    case 0:
-        free_tree(root);
-    	return 0;
-    	break;
-
-    case 1:
-        printf("Wpisz liczbę jaką chcesz dodać: ");
-        scanf("%i", &liczba);
-        root = insert(root, liczba);
-        break;
-     case 2:
-        printf("Wpisz liczbę jaką chcesz usunąć: ");
-        scanf("%i", &liczba);
-        root = delete(root, liczba);
-        break;
-    case 3:
-        show_tree(root, 2);
-        break;
-    default:
-        printf("Podaj właściwą opcję.");
-        Sleep(1000);
-        break;
-    }
-    }
-    return 0;
-}
